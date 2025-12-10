@@ -70,17 +70,17 @@ The entire layout is responsive and works across all screen sizes, optimized for
 ## 🗂️ Project Structure
 
 CountryScope/
-│── index.html
-│── README.md
-│
-├── css/
-│ └── style.css
-│
-├── js/
-│ └── script.js
-│
-└── assets/
-└── (optional images)
+- │── index.html
+- │── README.md
+- │
+- ├── css/
+- │ └── style.css
+- │
+- ├── js/
+- │ └── script.js
+- │
+- └── assets/
+- └── (optional images)
 
 ---
 
