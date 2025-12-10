@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Mobile responsiveness -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Meta description -->
+    <meta name="description"
+        content="CountryScope helps you explore countries around the world with search and region-based filtering.">
+
+    <!-- Google Fonts: Nunito Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <title>CountryScope</title>
+</head>
+
+<body>
+    <!-- ================================
+         HEADER SECTION
+    ================================= -->
+    <header>
+        <div class="container header-container">
+
+            <!-- Website title/logo -->
+            <p>Where in the world?</p>
+
+            <!-- Dark mode toggle button -->
+            <button type="button" id="mode-btn">
+                <i class="fa-regular fa-moon" id="theme-icon"></i> Dark Mode
+            </button>
+        </div>
+    </header>
+
+    <!-- ================================
+         MAIN CONTENT
+    ================================= -->
+    <main>
+        <div class="container main-container" id="countries-container">
+
+            <!-- ============================
+                 SEARCH & FILTER SECTION
+            ============================== -->
+            <section class="search-filter-section">
+
+                <!-- Search bar -->
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="search-input" placeholder="Search for a country...">
+                </div>
+
+                <!-- Region filter dropdown -->
+                <div id="region-filter" class="region-filter">
+                    <button type="button" class="show-menu" id="menu-btn">
+                        Filter by Region
+                        <i class="fa-solid fa-angle-down"></i>
+                    </button>
+
+                    <!-- Dropdown options -->
+                    <div id="region-select" class="region-select">
+                        <input type="radio" name="region" id="africa" value="Africa">
+                        <label for="africa">Africa</label>
+
+                        <input type="radio" name="region" id="americas" value="Americas">
+                        <label for="americas">Americas</label>
+
+                        <input type="radio" name="region" id="asia" value="Asia">
+                        <label for="asia">Asia</label>
+
+                        <input type="radio" name="region" id="europe" value="Europe">
+                        <label for="europe">Europe</label>
+
+                        <input type="radio" name="region" id="oceania" value="Oceania">
+                        <label for="oceania">Oceania</label>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============================
+                 COUNTRIES DISPLAY SECTION
+            ============================== -->
+            <section id="countries-section">
+                <!-- Countries dynamically loaded here via JavaScript -->
+            </section>
+        </div>
+
+        <div id="country-details" class="container country-detail hidden">
+            <button type="button" id="back-btn">
+                <i class="fa-solid fa-arrow-left-long"></i> Back
+            </button>
+            <div id="country-full-info" class="country-full-info">
+                <!--  
+                
+                </div>-->
+            </div>
+        </div>
+    </main>
+
+    <!-- Main script -->
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
